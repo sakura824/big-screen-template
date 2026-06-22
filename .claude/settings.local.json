@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep -l \"mounted\\\\|created\\\\|beforeDestroy\")",
+      "Bash(xargs grep -l \"addEventListener\")",
+      "Bash(xargs grep -L \"removeEventListener\")",
+      "Bash(cd /d D:\\\\gsd\\\\test\\\\big-screen)",
+      "Bash(npm run *)",
+      "Bash(xargs grep -l \"rehearsal\")"
+    ]
+  }
+}

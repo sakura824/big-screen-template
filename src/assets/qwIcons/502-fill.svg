@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30" height="30" viewBox="0 0 30 30">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="_-mask-" data-name="-mask-" width="30" height="30" transform="translate(626.182 452.605)" fill="rgba(0,0,0,0)" stroke="rgba(0,0,0,0)" stroke-width="1"/>
+    </clipPath>
+    <filter id="mai-copy">
+      <feOffset dy="-2" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="0.5" result="blur"/>
+      <feFlood flood-color="#9eaebe" result="color"/>
+      <feComposite operator="out" in="SourceGraphic" in2="blur"/>
+      <feComposite operator="in" in="color"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="_-mask-蒙版组_60" data-name="-mask-蒙版组 60" transform="translate(-626.182 -452.605)" clip-path="url(#clip-path)">
+    <g id="_502-fill" data-name="502-fill" transform="translate(4.385 49.753)">
+      <g data-type="innerShadowGroup">
+        <path id="mai-copy-2" data-name="mai-copy" d="M579.15,229.13c-5.017-4.953-12.242-4.065-12.242,2.152s8.163,6.258,13.442,2.055c5.654,5.249,13.2,2.955,13.442-2.055C593.791,224.454,584.444,223.772,579.15,229.13Zm-9.992,2.111c-.184-2.287,4.5-3.412,8.249-.562C574.377,233.753,569.581,234.4,569.158,231.241Zm12.688.75c4.124-4.421,9.3-4.278,9.749-1.245.454,2.3-5.163,3.858-9.741,1.241Z" transform="translate(56.447 186.902)" fill="#fdfdfd"/>
+        <g transform="matrix(1, 0, 0, 1, 621.8, 402.85)" filter="url(#mai-copy)">
+          <path id="mai-copy-3" data-name="mai-copy" d="M579.15,229.13c-5.017-4.953-12.242-4.065-12.242,2.152s8.163,6.258,13.442,2.055c5.654,5.249,13.2,2.955,13.442-2.055C593.791,224.454,584.444,223.772,579.15,229.13Zm-9.992,2.111c-.184-2.287,4.5-3.412,8.249-.562C574.377,233.753,569.581,234.4,569.158,231.241Zm12.688.75c4.124-4.421,9.3-4.278,9.749-1.245.454,2.3-5.163,3.858-9.741,1.241Z" transform="translate(-565.35 -215.95)" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

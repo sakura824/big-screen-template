@@ -1,0 +1,49 @@
+/**
+ * [配置] 大屏标准化视觉变量库
+ * 恢复说明：已完全还原为原项目浅色/蓝白清爽主题。
+ */
+
+:root {
+  --bg-color-main: #ffffff;          // 原本无全局深色背景，恢复白色
+  --bg-color-panel: #ffffff;         // 面板容器纯白背景
+  --primary-blue: #0099FF;           // 标准主色
+  --text-color-primary: #000000;     // 恢复主文字黑色
+  --text-color-secondary: #666666;   // 恢复次要文字深灰
+  --border-color-base: #e2e8f0;      // 常规边框浅灰
+}
+
+// 2. 风险等级色值（保持原样，这部分本身是业务规范）
+$risk-extreme: #C70101; 
+$risk-high:    #FF9F0A; 
+$risk-medium:  #FDEA6B; 
+$risk-low:     #188FFF; 
+
+// 3. 字体配置
+$font-family-title: "youshe", "Microsoft YaHei", sans-serif;
+$font-family-normal: "font-normal", sans-serif;
+
+$font-size-extra-large: 40px; 
+$font-size-large: 24px;       
+$font-size-medium: 18px;      
+$font-size-small: 14px;       
+
+// 4. 间距与布局
+$panel-padding: 10px;
+$panel-gap: 20px;
+$header-height: 83px;
+
+// 5. 动画配置
+$transition-speed-fast: 0.3s;
+$transition-speed-base: 0.5s;
+$ease-in-out-cubic: cubic-bezier(0.4, 0, 0.2, 1);
+
+// 风险等级全局类
+.text-risk-extreme { color: $risk-extreme !important; }
+.text-risk-high { color: $risk-high !important; }
+.text-risk-medium { color: $risk-medium !important; }
+.text-risk-low { color: $risk-low !important; }
+
+.bg-risk-extreme { background-color: $risk-extreme !important; }
+.bg-risk-high { background-color: $risk-high !important; }
+.bg-risk-medium { background-color: $risk-medium !important; }
+.bg-risk-low { background-color: $risk-low !important; }

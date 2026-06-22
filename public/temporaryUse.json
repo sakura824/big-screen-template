@@ -1,0 +1,550 @@
+{
+    "success": true,
+    "message": "操作成功！",
+    "code": 200,
+    "data": {
+        "curve": {
+            "id": "1965024776473292802",
+            "modelId": "1965021153081204738",
+            "title": "一百年一遇",
+            "stepMin": 5,
+            "description": null,
+            "isActive": true,
+            "createBy": "1",
+            "createTime": "2025-09-08 20:09:49",
+            "updateBy": null,
+            "updateTime": "2025-09-08 20:09:52",
+            "PYear": 100,
+            "TMin": 180
+        },
+        "results": [
+            {
+                "sequenceNumber": 1,
+                "timeMinutes": 5,
+                "timeHours": 0.08,
+                "instantaneousIntensity": 4.01,
+                "cumulativeRainfall": 20.04
+            },
+            {
+                "sequenceNumber": 2,
+                "timeMinutes": 10,
+                "timeHours": 0.17,
+                "instantaneousIntensity": 3.4,
+                "cumulativeRainfall": 37.04
+            },
+            {
+                "sequenceNumber": 3,
+                "timeMinutes": 15,
+                "timeHours": 0.25,
+                "instantaneousIntensity": 2.97,
+                "cumulativeRainfall": 51.92
+            },
+            {
+                "sequenceNumber": 4,
+                "timeMinutes": 20,
+                "timeHours": 0.33,
+                "instantaneousIntensity": 2.65,
+                "cumulativeRainfall": 65.19
+            },
+            {
+                "sequenceNumber": 5,
+                "timeMinutes": 25,
+                "timeHours": 0.42,
+                "instantaneousIntensity": 2.41,
+                "cumulativeRainfall": 77.22
+            },
+            {
+                "sequenceNumber": 6,
+                "timeMinutes": 30,
+                "timeHours": 0.5,
+                "instantaneousIntensity": 2.21,
+                "cumulativeRainfall": 88.25
+            },
+            {
+                "sequenceNumber": 7,
+                "timeMinutes": 35,
+                "timeHours": 0.58,
+                "instantaneousIntensity": 2.04,
+                "cumulativeRainfall": 98.45
+            },
+            {
+                "sequenceNumber": 8,
+                "timeMinutes": 40,
+                "timeHours": 0.67,
+                "instantaneousIntensity": 1.9,
+                "cumulativeRainfall": 107.95
+            },
+            {
+                "sequenceNumber": 9,
+                "timeMinutes": 45,
+                "timeHours": 0.75,
+                "instantaneousIntensity": 1.78,
+                "cumulativeRainfall": 116.86
+            },
+            {
+                "sequenceNumber": 10,
+                "timeMinutes": 50,
+                "timeHours": 0.83,
+                "instantaneousIntensity": 1.68,
+                "cumulativeRainfall": 125.26
+            },
+            {
+                "sequenceNumber": 11,
+                "timeMinutes": 55,
+                "timeHours": 0.92,
+                "instantaneousIntensity": 1.59,
+                "cumulativeRainfall": 133.22
+            },
+            {
+                "sequenceNumber": 12,
+                "timeMinutes": 60,
+                "timeHours": 1,
+                "instantaneousIntensity": 1.51,
+                "cumulativeRainfall": 140.77
+            },
+            {
+                "sequenceNumber": 13,
+                "timeMinutes": 65,
+                "timeHours": 1.08,
+                "instantaneousIntensity": 1.44,
+                "cumulativeRainfall": 147.97
+            },
+            {
+                "sequenceNumber": 14,
+                "timeMinutes": 70,
+                "timeHours": 1.17,
+                "instantaneousIntensity": 1.38,
+                "cumulativeRainfall": 154.86
+            },
+            {
+                "sequenceNumber": 15,
+                "timeMinutes": 75,
+                "timeHours": 1.25,
+                "instantaneousIntensity": 1.32,
+                "cumulativeRainfall": 161.46
+            },
+            {
+                "sequenceNumber": 16,
+                "timeMinutes": 80,
+                "timeHours": 1.33,
+                "instantaneousIntensity": 1.27,
+                "cumulativeRainfall": 167.8
+            },
+            {
+                "sequenceNumber": 17,
+                "timeMinutes": 85,
+                "timeHours": 1.42,
+                "instantaneousIntensity": 1.22,
+                "cumulativeRainfall": 173.9
+            },
+            {
+                "sequenceNumber": 18,
+                "timeMinutes": 90,
+                "timeHours": 1.5,
+                "instantaneousIntensity": 1.18,
+                "cumulativeRainfall": 179.79
+            },
+            {
+                "sequenceNumber": 19,
+                "timeMinutes": 95,
+                "timeHours": 1.58,
+                "instantaneousIntensity": 1.14,
+                "cumulativeRainfall": 185.48
+            },
+            {
+                "sequenceNumber": 20,
+                "timeMinutes": 100,
+                "timeHours": 1.67,
+                "instantaneousIntensity": 1.1,
+                "cumulativeRainfall": 190.98
+            },
+            {
+                "sequenceNumber": 21,
+                "timeMinutes": 105,
+                "timeHours": 1.75,
+                "instantaneousIntensity": 1.07,
+                "cumulativeRainfall": 196.31
+            },
+            {
+                "sequenceNumber": 22,
+                "timeMinutes": 110,
+                "timeHours": 1.83,
+                "instantaneousIntensity": 1.03,
+                "cumulativeRainfall": 201.48
+            },
+            {
+                "sequenceNumber": 23,
+                "timeMinutes": 115,
+                "timeHours": 1.92,
+                "instantaneousIntensity": 1,
+                "cumulativeRainfall": 206.51
+            },
+            {
+                "sequenceNumber": 24,
+                "timeMinutes": 120,
+                "timeHours": 2,
+                "instantaneousIntensity": 0.98,
+                "cumulativeRainfall": 211.39
+            },
+            {
+                "sequenceNumber": 25,
+                "timeMinutes": 125,
+                "timeHours": 2.08,
+                "instantaneousIntensity": 0.95,
+                "cumulativeRainfall": 216.15
+            },
+            {
+                "sequenceNumber": 26,
+                "timeMinutes": 130,
+                "timeHours": 2.17,
+                "instantaneousIntensity": 0.93,
+                "cumulativeRainfall": 220.78
+            },
+            {
+                "sequenceNumber": 27,
+                "timeMinutes": 135,
+                "timeHours": 2.25,
+                "instantaneousIntensity": 0.9,
+                "cumulativeRainfall": 225.3
+            },
+            {
+                "sequenceNumber": 28,
+                "timeMinutes": 140,
+                "timeHours": 2.33,
+                "instantaneousIntensity": 0.88,
+                "cumulativeRainfall": 229.71
+            },
+            {
+                "sequenceNumber": 29,
+                "timeMinutes": 145,
+                "timeHours": 2.42,
+                "instantaneousIntensity": 0.86,
+                "cumulativeRainfall": 234.01
+            },
+            {
+                "sequenceNumber": 30,
+                "timeMinutes": 150,
+                "timeHours": 2.5,
+                "instantaneousIntensity": 0.84,
+                "cumulativeRainfall": 238.22
+            },
+            {
+                "sequenceNumber": 31,
+                "timeMinutes": 155,
+                "timeHours": 2.58,
+                "instantaneousIntensity": 0.82,
+                "cumulativeRainfall": 242.34
+            },
+            {
+                "sequenceNumber": 32,
+                "timeMinutes": 160,
+                "timeHours": 2.67,
+                "instantaneousIntensity": 0.81,
+                "cumulativeRainfall": 246.37
+            },
+            {
+                "sequenceNumber": 33,
+                "timeMinutes": 165,
+                "timeHours": 2.75,
+                "instantaneousIntensity": 0.79,
+                "cumulativeRainfall": 250.31
+            },
+            {
+                "sequenceNumber": 34,
+                "timeMinutes": 170,
+                "timeHours": 2.83,
+                "instantaneousIntensity": 0.77,
+                "cumulativeRainfall": 254.18
+            },
+            {
+                "sequenceNumber": 35,
+                "timeMinutes": 175,
+                "timeHours": 2.92,
+                "instantaneousIntensity": 0.76,
+                "cumulativeRainfall": 257.97
+            },
+            {
+                "sequenceNumber": 36,
+                "timeMinutes": 180,
+                "timeHours": 3,
+                "instantaneousIntensity": 0.74,
+                "cumulativeRainfall": 261.69
+            }
+        ],
+        "resultCount": 36,
+        "curves": [
+            {
+                "curve": {
+                    "id": "1965024776473292802",
+                    "modelId": "1965021153081204738",
+                    "title": "一百年一遇",
+                    "stepMin": 5,
+                    "description": null,
+                    "isActive": true,
+                    "createBy": "1",
+                    "createTime": "2025-09-08 20:09:49",
+                    "updateBy": null,
+                    "updateTime": "2025-09-08 20:09:52",
+                    "PYear": 100,
+                    "TMin": 180
+                },
+                "results": [
+                    {
+                        "sequenceNumber": 1,
+                        "timeMinutes": 5,
+                        "timeHours": 0.08,
+                        "instantaneousIntensity": 4.01,
+                        "cumulativeRainfall": 20.04
+                    },
+                    {
+                        "sequenceNumber": 2,
+                        "timeMinutes": 10,
+                        "timeHours": 0.17,
+                        "instantaneousIntensity": 3.4,
+                        "cumulativeRainfall": 37.04
+                    },
+                    {
+                        "sequenceNumber": 3,
+                        "timeMinutes": 15,
+                        "timeHours": 0.25,
+                        "instantaneousIntensity": 2.97,
+                        "cumulativeRainfall": 51.92
+                    },
+                    {
+                        "sequenceNumber": 4,
+                        "timeMinutes": 20,
+                        "timeHours": 0.33,
+                        "instantaneousIntensity": 2.65,
+                        "cumulativeRainfall": 65.19
+                    },
+                    {
+                        "sequenceNumber": 5,
+                        "timeMinutes": 25,
+                        "timeHours": 0.42,
+                        "instantaneousIntensity": 2.41,
+                        "cumulativeRainfall": 77.22
+                    },
+                    {
+                        "sequenceNumber": 6,
+                        "timeMinutes": 30,
+                        "timeHours": 0.5,
+                        "instantaneousIntensity": 2.21,
+                        "cumulativeRainfall": 88.25
+                    },
+                    {
+                        "sequenceNumber": 7,
+                        "timeMinutes": 35,
+                        "timeHours": 0.58,
+                        "instantaneousIntensity": 2.04,
+                        "cumulativeRainfall": 98.45
+                    },
+                    {
+                        "sequenceNumber": 8,
+                        "timeMinutes": 40,
+                        "timeHours": 0.67,
+                        "instantaneousIntensity": 1.9,
+                        "cumulativeRainfall": 107.95
+                    },
+                    {
+                        "sequenceNumber": 9,
+                        "timeMinutes": 45,
+                        "timeHours": 0.75,
+                        "instantaneousIntensity": 1.78,
+                        "cumulativeRainfall": 116.86
+                    },
+                    {
+                        "sequenceNumber": 10,
+                        "timeMinutes": 50,
+                        "timeHours": 0.83,
+                        "instantaneousIntensity": 1.68,
+                        "cumulativeRainfall": 125.26
+                    },
+                    {
+                        "sequenceNumber": 11,
+                        "timeMinutes": 55,
+                        "timeHours": 0.92,
+                        "instantaneousIntensity": 1.59,
+                        "cumulativeRainfall": 133.22
+                    },
+                    {
+                        "sequenceNumber": 12,
+                        "timeMinutes": 60,
+                        "timeHours": 1,
+                        "instantaneousIntensity": 1.51,
+                        "cumulativeRainfall": 140.77
+                    },
+                    {
+                        "sequenceNumber": 13,
+                        "timeMinutes": 65,
+                        "timeHours": 1.08,
+                        "instantaneousIntensity": 1.44,
+                        "cumulativeRainfall": 147.97
+                    },
+                    {
+                        "sequenceNumber": 14,
+                        "timeMinutes": 70,
+                        "timeHours": 1.17,
+                        "instantaneousIntensity": 1.38,
+                        "cumulativeRainfall": 154.86
+                    },
+                    {
+                        "sequenceNumber": 15,
+                        "timeMinutes": 75,
+                        "timeHours": 1.25,
+                        "instantaneousIntensity": 1.32,
+                        "cumulativeRainfall": 161.46
+                    },
+                    {
+                        "sequenceNumber": 16,
+                        "timeMinutes": 80,
+                        "timeHours": 1.33,
+                        "instantaneousIntensity": 1.27,
+                        "cumulativeRainfall": 167.8
+                    },
+                    {
+                        "sequenceNumber": 17,
+                        "timeMinutes": 85,
+                        "timeHours": 1.42,
+                        "instantaneousIntensity": 1.22,
+                        "cumulativeRainfall": 173.9
+                    },
+                    {
+                        "sequenceNumber": 18,
+                        "timeMinutes": 90,
+                        "timeHours": 1.5,
+                        "instantaneousIntensity": 1.18,
+                        "cumulativeRainfall": 179.79
+                    },
+                    {
+                        "sequenceNumber": 19,
+                        "timeMinutes": 95,
+                        "timeHours": 1.58,
+                        "instantaneousIntensity": 1.14,
+                        "cumulativeRainfall": 185.48
+                    },
+                    {
+                        "sequenceNumber": 20,
+                        "timeMinutes": 100,
+                        "timeHours": 1.67,
+                        "instantaneousIntensity": 1.1,
+                        "cumulativeRainfall": 190.98
+                    },
+                    {
+                        "sequenceNumber": 21,
+                        "timeMinutes": 105,
+                        "timeHours": 1.75,
+                        "instantaneousIntensity": 1.07,
+                        "cumulativeRainfall": 196.31
+                    },
+                    {
+                        "sequenceNumber": 22,
+                        "timeMinutes": 110,
+                        "timeHours": 1.83,
+                        "instantaneousIntensity": 1.03,
+                        "cumulativeRainfall": 201.48
+                    },
+                    {
+                        "sequenceNumber": 23,
+                        "timeMinutes": 115,
+                        "timeHours": 1.92,
+                        "instantaneousIntensity": 1,
+                        "cumulativeRainfall": 206.51
+                    },
+                    {
+                        "sequenceNumber": 24,
+                        "timeMinutes": 120,
+                        "timeHours": 2,
+                        "instantaneousIntensity": 0.98,
+                        "cumulativeRainfall": 211.39
+                    },
+                    {
+                        "sequenceNumber": 25,
+                        "timeMinutes": 125,
+                        "timeHours": 2.08,
+                        "instantaneousIntensity": 0.95,
+                        "cumulativeRainfall": 216.15
+                    },
+                    {
+                        "sequenceNumber": 26,
+                        "timeMinutes": 130,
+                        "timeHours": 2.17,
+                        "instantaneousIntensity": 0.93,
+                        "cumulativeRainfall": 220.78
+                    },
+                    {
+                        "sequenceNumber": 27,
+                        "timeMinutes": 135,
+                        "timeHours": 2.25,
+                        "instantaneousIntensity": 0.9,
+                        "cumulativeRainfall": 225.3
+                    },
+                    {
+                        "sequenceNumber": 28,
+                        "timeMinutes": 140,
+                        "timeHours": 2.33,
+                        "instantaneousIntensity": 0.88,
+                        "cumulativeRainfall": 229.71
+                    },
+                    {
+                        "sequenceNumber": 29,
+                        "timeMinutes": 145,
+                        "timeHours": 2.42,
+                        "instantaneousIntensity": 0.86,
+                        "cumulativeRainfall": 234.01
+                    },
+                    {
+                        "sequenceNumber": 30,
+                        "timeMinutes": 150,
+                        "timeHours": 2.5,
+                        "instantaneousIntensity": 0.84,
+                        "cumulativeRainfall": 238.22
+                    },
+                    {
+                        "sequenceNumber": 31,
+                        "timeMinutes": 155,
+                        "timeHours": 2.58,
+                        "instantaneousIntensity": 0.82,
+                        "cumulativeRainfall": 242.34
+                    },
+                    {
+                        "sequenceNumber": 32,
+                        "timeMinutes": 160,
+                        "timeHours": 2.67,
+                        "instantaneousIntensity": 0.81,
+                        "cumulativeRainfall": 246.37
+                    },
+                    {
+                        "sequenceNumber": 33,
+                        "timeMinutes": 165,
+                        "timeHours": 2.75,
+                        "instantaneousIntensity": 0.79,
+                        "cumulativeRainfall": 250.31
+                    },
+                    {
+                        "sequenceNumber": 34,
+                        "timeMinutes": 170,
+                        "timeHours": 2.83,
+                        "instantaneousIntensity": 0.77,
+                        "cumulativeRainfall": 254.18
+                    },
+                    {
+                        "sequenceNumber": 35,
+                        "timeMinutes": 175,
+                        "timeHours": 2.92,
+                        "instantaneousIntensity": 0.76,
+                        "cumulativeRainfall": 257.97
+                    },
+                    {
+                        "sequenceNumber": 36,
+                        "timeMinutes": 180,
+                        "timeHours": 3,
+                        "instantaneousIntensity": 0.74,
+                        "cumulativeRainfall": 261.69
+                    }
+                ],
+                "resultCount": 36
+            }
+        ]
+    },
+    "timestamp": 1757333578447
+}

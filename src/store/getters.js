@@ -1,0 +1,40 @@
+const getters = {
+  dateList: state => state.weather.dateList,
+  windScaleDays: state => state.weather.windScaleDays,
+  tempMaxs: state => state.weather.tempMaxs,
+  tempMins: state => state.weather.tempMins,
+  nowWeather: state => state.weather.nowWeather,
+  iconDays: state => state.weather.iconDays,
+  scale: state => state.common.scale,
+  pointDialogVisible: state => state.common.pointDialogVisible,
+  markersMap: state => state.map.markersMap,
+  modelParameters: state => state.modelParameters.modelParameters,
+  enlargePoint: state => state.map.enlargePoint,
+  levels: state => state.map.levels,
+  token: state => state.login.token,
+  isPanelsVisible: state => state.common.isPanelsVisible,
+  radarData: state => state.map.radarData,
+  sliderValue: state => state.map.sliderValue,
+  typhoonList: state => state.typhoon.typhoonList,
+  currentTyphoon: state => state.typhoon.currentTyphoon,
+  currentStatus: state => state.typhoon.currentStatus,
+  isShowTyphoon: state => state.typhoon.isShowTyphoon,
+  singleTyphoonData: state => state.typhoon.singleTyphoonData,
+  sectionValue: state => state.common.sectionValue,
+  sectionList: state => state.common.sectionList,
+  realTimeHistoryData: state => state.common.realTimeHistoryData,
+  isFtechLegendId: state => state.map.isFtechLegendId,
+  sliderStatus: state => state.map.sliderStatus,
+  showLegend: state => state.map.showLegend,
+  currentTimeMarkers: state => state.map.currentTimeMarkers,
+  currentTimeMarkersData: state => state.map.currentTimeMarkersData,
+  specialLegendItems: state => state.map.specialLegendItems,
+  needSpecialLegendItems: state => state.map.needSpecialLegendItems,
+  currentSliderRequestLoading: state => state.common.currentSliderRequestLoading,
+  historyModuleData: state => state.common.historyModuleData,
+  // allMarkers: state => {
+  //   return Object.values(state.map.markersMap)
+  //     .reduce((acc, curr) => acc.concat(curr.markers || []), [])
+  // }
+}
+export default getters

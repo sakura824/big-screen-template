@@ -1,0 +1,175 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "geometry": {
+                "coordinates": [
+                    [
+                        119.448734,
+                        32.772806
+                    ],
+                    [
+                        119.448766,
+                        32.772529
+                    ]
+                ],
+                "type": "LineString"
+            },
+            "type": "Feature",
+            "properties": {
+                "gj": null,
+                "qdmsAvg": 2.5,
+                "regionName": "瘦西湖排涝片区",
+                "flowDevCode": null,
+                "sjcxx": null,
+                "sectionId": "1958347820823056385",
+                "sjzdll": null,
+                "sectionName": "黄金坝控制断面",
+                "zdmsAvg": 2.5,
+                "regionId": "1958346415244677122",
+                "fullPipeDeviceCode": null,
+                "parentObjectid": "26482",
+                "zdgcAvg": 4.5,
+                "id": "1958008463087996938",
+                "levelDevCode": "JSZR25030024",
+                "qdgcAvg": 4.5
+            }
+        },
+        {
+            "geometry": {
+                "coordinates": [
+                    [
+                        119.475774,
+                        32.83795
+                    ],
+                    [
+                        119.475768,
+                        32.838053
+                    ]
+                ],
+                "type": "LineString"
+            },
+            "type": "Feature",
+            "properties": {
+                "gj": null,
+                "qdmsAvg": 0.5,
+                "regionName": "瘦西湖排涝片区",
+                "flowDevCode": null,
+                "sjcxx": null,
+                "sectionId": "1958347685254762497",
+                "sjzdll": null,
+                "sectionName": "高桥控制断面",
+                "zdmsAvg": 0.5,
+                "regionId": "1958346415244677122",
+                "fullPipeDeviceCode": null,
+                "parentObjectid": "26496",
+                "zdgcAvg": 2.5,
+                "id": "1958008463087996939",
+                "levelDevCode": "JSZR25030024",
+                "qdgcAvg": 2.5
+            }
+        },
+        {
+            "geometry": {
+                "coordinates": [
+                    [
+                        119.475768,
+                        32.838053
+                    ],
+                    [
+                        119.475765,
+                        32.838077
+                    ]
+                ],
+                "type": "LineString"
+            },
+            "type": "Feature",
+            "properties": {
+                "gj": null,
+                "qdmsAvg": 0.5,
+                "regionName": "瘦西湖排涝片区",
+                "flowDevCode": null,
+                "sjcxx": null,
+                "sectionId": "1958347489150078977",
+                "sjzdll": null,
+                "sectionName": "便衣门控制断面",
+                "zdmsAvg": 0.5,
+                "regionId": "1958346415244677122",
+                "fullPipeDeviceCode": null,
+                "parentObjectid": "26497",
+                "zdgcAvg": 2.5,
+                "id": "1958008463092191234",
+                "levelDevCode": "JSZR25030024",
+                "qdgcAvg": 2.5
+            }
+        },
+        {
+            "geometry": {
+                "coordinates": [
+                    [
+                        119.449658,
+                        32.840367
+                    ],
+                    [
+                        119.449682,
+                        32.840383
+                    ]
+                ],
+                "type": "LineString"
+            },
+            "type": "Feature",
+            "properties": {
+                "gj": "",
+                "qdmsAvg": 0.5,
+                "regionName": "瘦西湖排涝片区",
+                "flowDevCode": null,
+                "sjcxx": null,
+                "sectionId": "1958347168537481218",
+                "sjzdll": null,
+                "sectionName": "安墩控制断面",
+                "zdmsAvg": 1.5,
+                "regionId": "1958346415244677122",
+                "fullPipeDeviceCode": null,
+                "parentObjectid": "26499",
+                "zdgcAvg": 3.5,
+                "id": "1958008463092191236",
+                "levelDevCode": "JSZR25030024",
+                "qdgcAvg": 3.5
+            }
+        },
+        {
+            "geometry": {
+                "coordinates": [
+                    [
+                        119.449674,
+                        32.840194
+                    ],
+                    [
+                        119.449678,
+                        32.840136
+                    ]
+                ],
+                "type": "LineString"
+            },
+            "type": "Feature",
+            "properties": {
+                "gj": "",
+                "qdmsAvg": 0.5,
+                "regionName": "瘦西湖排涝片区",
+                "flowDevCode": "6fcb02ec-fc7b-4bf1-b626-401e216c8216",
+                "sjcxx": null,
+                "sectionId": "1958347330676690945",
+                "sjzdll": null,
+                "sectionName": "钞关控制断面",
+                "zdmsAvg": 1.5,
+                "regionId": "1958346415244677122",
+                "fullPipeDeviceCode": null,
+                "parentObjectid": "26498",
+                "zdgcAvg": 3.5,
+                "id": "1958008463092191235",
+                "levelDevCode": "JSZR25030024",
+                "qdgcAvg": 3.5
+            }
+        }
+    ]
+}

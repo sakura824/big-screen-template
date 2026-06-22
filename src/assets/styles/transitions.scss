@@ -1,0 +1,87 @@
+//动画配置
+$panel-animation-duration: 0.5s;
+$panel-animation-timing: cubic-bezier(0.4, 0, 0.2, 1);
+
+//动画mixin
+@mixin panel-animation($name) {
+  &-enter-active {
+    animation: $name $panel-animation-duration $panel-animation-timing;
+  }
+  
+  &-leave-active {
+    animation: $name $panel-animation-duration $panel-animation-timing reverse;
+  }
+}
+
+//应用动画
+.slide-right { @include panel-animation(show-panel-right); }
+.slide-left { @include panel-animation(show-panel-left); }
+.slide-up { @include panel-animation(show-panel-bottom); }
+.center-panel { @include panel-animation(show-panel); }
+
+//基础transform动画mixin
+@mixin transform-keyframe($name, $transform) {
+  @keyframes #{$name} {
+    0% {
+      transform: $transform;
+      opacity: 0;
+    }
+    100% {
+      transform: translate(0);
+      opacity: 1;
+    }
+  }
+}
+
+// 定义关键帧
+@include transform-keyframe(show-panel-left, translateX(100%));
+@include transform-keyframe(show-panel-right, translateX(-100%));
+@include transform-keyframe(show-panel-bottom, translateY(100%));
+
+@keyframes show-panel {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+// 右侧滑入
+.slide-right-enter-active,
+.slide-right-leave-active {
+  transition: all $panel-animation-duration $panel-animation-timing;
+}
+.slide-right-enter-from,
+.slide-right-leave-to {
+  transform: translateX(-100%);
+  opacity: 0;
+}
+
+// 左侧滑入
+.slide-left-enter-active,
+.slide-left-leave-active {
+  transition: all $panel-animation-duration $panel-animation-timing;
+}
+.slide-left-enter-from,
+.slide-left-leave-to {
+  transform: translateX(100%);
+  opacity: 0;
+}
+
+// 底部滑入
+.slide-up-enter-active,
+.slide-up-leave-active {
+  transition: all $panel-animation-duration $panel-animation-timing;
+}
+.slide-up-enter-from,
+.slide-up-leave-to {
+  transform: translateY(100%);
+  opacity: 0;
+}
+
+// 淡入淡出
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity $panel-animation-duration $panel-animation-timing;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "latitude": 32.39814,
+    "longitude": 119.50151,
+    "intensity": 463
+  },
+  {
+    "latitude": 32.3972,
+    "longitude": 119.48251,
+    "intensity": 489
+  },
+  {
+    "latitude": 32.3957,
+    "longitude": 119.48241,
+    "intensity": 847
+  },
+  {
+    "latitude": 32.39794,
+    "longitude": 119.48501,
+    "intensity": 663
+  },
+  {
+    "latitude": 32.40044,
+    "longitude": 119.49164,
+    "intensity": 745
+  },
+  {
+    "latitude": 32.41099,
+    "longitude": 119.49495,
+    "intensity": 411
+  },
+  {
+    "latitude": 32.41433,
+    "longitude": 119.4943,
+    "intensity": 990
+  },
+  {
+    "latitude": 32.41622,
+    "longitude": 119.49245,
+    "intensity": 439
+  },
+  {
+    "latitude": 32.41593,
+    "longitude": 119.50012,
+    "intensity": 189
+  },
+  {
+    "latitude": 32.42107,
+    "longitude": 119.50186,
+    "intensity": 735
+  },
+  {
+    "latitude": 32.40456,
+    "longitude": 119.50518,
+    "intensity": 125
+  },
+  {
+    "latitude": 32.40186,
+    "longitude": 119.50293,
+    "intensity": 679
+  },
+  {
+    "latitude": 32.40823,
+    "longitude": 119.50292,
+    "intensity": 654
+  },
+  {
+    "latitude": 32.39814,
+    "longitude": 119.50151,
+    "intensity": 473
+  },
+  {
+    "latitude": 32.3972,
+    "longitude": 119.48251,
+    "intensity": 283
+  },
+  {
+    "latitude": 32.3957,
+    "longitude": 119.48241,
+    "intensity": 994
+  },
+  {
+    "latitude": 32.39794,
+    "longitude": 119.48501,
+    "intensity": 612
+  },
+  {
+    "latitude": 32.40044,
+    "longitude": 119.49164,
+    "intensity": 399
+  },
+  {
+    "latitude": 32.41099,
+    "longitude": 119.49495,
+    "intensity": 1000
+  },
+  {
+    "latitude": 32.41433,
+    "longitude": 119.4943,
+    "intensity": 560
+  },
+  {
+    "latitude": 32.41622,
+    "longitude": 119.49245,
+    "intensity": 994
+  },
+  {
+    "latitude": 32.41593,
+    "longitude": 119.50012,
+    "intensity": 368
+  },
+  {
+    "latitude": 32.42107,
+    "longitude": 119.50186,
+    "intensity": 932
+  },
+  {
+    "latitude": 32.40456,
+    "longitude": 119.50518,
+    "intensity": 342
+  },
+  {
+    "latitude": 32.40186,
+    "longitude": 119.50293,
+    "intensity": 442
+  },
+  {
+    "latitude": 32.40823,
+    "longitude": 119.50292,
+    "intensity": 100
+  }
+]

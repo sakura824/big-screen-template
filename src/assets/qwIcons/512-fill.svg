@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30" height="30" viewBox="0 0 30 30">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="_-mask-" data-name="-mask-" width="30" height="30" transform="translate(670.182 405.5)" fill="rgba(0,0,0,0)" stroke="rgba(0,0,0,0)" stroke-width="1"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="0.602" y1="0.301" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e0feff"/>
+      <stop offset="1" stop-color="#0099ea"/>
+    </linearGradient>
+    <filter id="椭圆_2096" x="5.22" y="4.561" width="2.87" height="2.87" filterUnits="userSpaceOnUse">
+      <feOffset dy="-1" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="0.5" result="blur"/>
+      <feFlood flood-color="#015884" flood-opacity="0.4" result="color"/>
+      <feComposite operator="out" in="SourceGraphic" in2="blur"/>
+      <feComposite operator="in" in="color"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+    <filter id="椭圆_2102" x="13.035" y="6.906" width="2.87" height="2.87" filterUnits="userSpaceOnUse">
+      <feOffset dy="-1" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="0.5" result="blur-2"/>
+      <feFlood flood-color="#015884" flood-opacity="0.4" result="color-2"/>
+      <feComposite operator="out" in="SourceGraphic" in2="blur-2"/>
+      <feComposite operator="in" in="color-2"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+    <filter id="椭圆_2103" x="13.035" y="19.798" width="2.87" height="2.87" filterUnits="userSpaceOnUse">
+      <feOffset dy="-1" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="0.5" result="blur-3"/>
+      <feFlood flood-color="#015884" flood-opacity="0.4" result="color-3"/>
+      <feComposite operator="out" in="SourceGraphic" in2="blur-3"/>
+      <feComposite operator="in" in="color-3"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+    <filter id="椭圆_2100" x="5.22" y="22.568" width="2.87" height="2.87" filterUnits="userSpaceOnUse">
+      <feOffset dy="-1" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="0.5" result="blur-4"/>
+      <feFlood flood-color="#015884" flood-opacity="0.4" result="color-4"/>
+      <feComposite operator="out" in="SourceGraphic" in2="blur-4"/>
+      <feComposite operator="in" in="color-4"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+    <filter id="椭圆_2099" x="20.85" y="4.561" width="2.87" height="2.87" filterUnits="userSpaceOnUse">
+      <feOffset dy="-1" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="0.5" result="blur-5"/>
+      <feFlood flood-color="#015884" flood-opacity="0.4" result="color-5"/>
+      <feComposite operator="out" in="SourceGraphic" in2="blur-5"/>
+      <feComposite operator="in" in="color-5"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+    <filter id="椭圆_2101" x="20.85" y="22.568" width="2.87" height="2.87" filterUnits="userSpaceOnUse">
+      <feOffset dy="-1" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="0.5" result="blur-6"/>
+      <feFlood flood-color="#015884" flood-opacity="0.4" result="color-6"/>
+      <feComposite operator="out" in="SourceGraphic" in2="blur-6"/>
+      <feComposite operator="in" in="color-6"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+    <filter id="mai-copy">
+      <feOffset dy="-2" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="0.5" result="blur-7"/>
+      <feFlood flood-color="#9eaebe" result="color-7"/>
+      <feComposite operator="out" in="SourceGraphic" in2="blur-7"/>
+      <feComposite operator="in" in="color-7"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="_-mask-蒙版组_60" data-name="-mask-蒙版组 60" transform="translate(-670.182 -405.5)" clip-path="url(#clip-path)">
+    <g id="_512-fill" data-name="512-fill" transform="translate(47.895 2.904)">
+      <g data-type="innerShadowGroup">
+        <circle id="椭圆_2096-2" data-name="椭圆 2096" cx="1.385" cy="1.385" r="1.385" transform="translate(627.557 407.207)" fill="url(#linear-gradient)"/>
+        <g transform="matrix(1, 0, 0, 1, 622.29, 402.6)" filter="url(#椭圆_2096)">
+          <circle id="椭圆_2096-3" data-name="椭圆 2096" cx="1.385" cy="1.385" r="1.385" transform="translate(5.27 4.61)" fill="#fff"/>
+        </g>
+        <circle id="椭圆_2096-4" data-name="椭圆 2096" cx="1.385" cy="1.385" r="1.385" transform="translate(627.557 407.207)" fill="none" stroke="#1094d6" stroke-width="0.1"/>
+      </g>
+      <g data-type="innerShadowGroup">
+        <circle id="椭圆_2102-2" data-name="椭圆 2102" cx="1.385" cy="1.385" r="1.385" transform="translate(635.372 409.552)" fill="url(#linear-gradient)"/>
+        <g transform="matrix(1, 0, 0, 1, 622.29, 402.6)" filter="url(#椭圆_2102)">
+          <circle id="椭圆_2102-3" data-name="椭圆 2102" cx="1.385" cy="1.385" r="1.385" transform="translate(13.09 6.96)" fill="#fff"/>
+        </g>
+        <circle id="椭圆_2102-4" data-name="椭圆 2102" cx="1.385" cy="1.385" r="1.385" transform="translate(635.372 409.552)" fill="none" stroke="#1094d6" stroke-width="0.1"/>
+      </g>
+      <g data-type="innerShadowGroup">
+        <circle id="椭圆_2103-2" data-name="椭圆 2103" cx="1.385" cy="1.385" r="1.385" transform="translate(635.372 422.444)" fill="url(#linear-gradient)"/>
+        <g transform="matrix(1, 0, 0, 1, 622.29, 402.6)" filter="url(#椭圆_2103)">
+          <circle id="椭圆_2103-3" data-name="椭圆 2103" cx="1.385" cy="1.385" r="1.385" transform="translate(13.09 19.85)" fill="#fff"/>
+        </g>
+        <circle id="椭圆_2103-4" data-name="椭圆 2103" cx="1.385" cy="1.385" r="1.385" transform="translate(635.372 422.444)" fill="none" stroke="#1094d6" stroke-width="0.1"/>
+      </g>
+      <g data-type="innerShadowGroup">
+        <circle id="椭圆_2100-2" data-name="椭圆 2100" cx="1.385" cy="1.385" r="1.385" transform="translate(627.557 425.214)" fill="url(#linear-gradient)"/>
+        <g transform="matrix(1, 0, 0, 1, 622.29, 402.6)" filter="url(#椭圆_2100)">
+          <circle id="椭圆_2100-3" data-name="椭圆 2100" cx="1.385" cy="1.385" r="1.385" transform="translate(5.27 22.62)" fill="#fff"/>
+        </g>
+        <circle id="椭圆_2100-4" data-name="椭圆 2100" cx="1.385" cy="1.385" r="1.385" transform="translate(627.557 425.214)" fill="none" stroke="#1094d6" stroke-width="0.1"/>
+      </g>
+      <g data-type="innerShadowGroup">
+        <circle id="椭圆_2099-2" data-name="椭圆 2099" cx="1.385" cy="1.385" r="1.385" transform="translate(643.187 407.207)" fill="url(#linear-gradient)"/>
+        <g transform="matrix(1, 0, 0, 1, 622.29, 402.6)" filter="url(#椭圆_2099)">
+          <circle id="椭圆_2099-3" data-name="椭圆 2099" cx="1.385" cy="1.385" r="1.385" transform="translate(20.9 4.61)" fill="#fff"/>
+        </g>
+        <circle id="椭圆_2099-4" data-name="椭圆 2099" cx="1.385" cy="1.385" r="1.385" transform="translate(643.187 407.207)" fill="none" stroke="#1094d6" stroke-width="0.1"/>
+      </g>
+      <g data-type="innerShadowGroup">
+        <circle id="椭圆_2101-2" data-name="椭圆 2101" cx="1.385" cy="1.385" r="1.385" transform="translate(643.187 425.214)" fill="url(#linear-gradient)"/>
+        <g transform="matrix(1, 0, 0, 1, 622.29, 402.6)" filter="url(#椭圆_2101)">
+          <circle id="椭圆_2101-3" data-name="椭圆 2101" cx="1.385" cy="1.385" r="1.385" transform="translate(20.9 22.62)" fill="#fff"/>
+        </g>
+        <circle id="椭圆_2101-4" data-name="椭圆 2101" cx="1.385" cy="1.385" r="1.385" transform="translate(643.187 425.214)" fill="none" stroke="#1094d6" stroke-width="0.1"/>
+      </g>
+      <g data-type="innerShadowGroup">
+        <path id="mai-copy-2" data-name="mai-copy" d="M579.6,229.26c-5.2-5.134-12.688-4.213-12.688,2.231s8.46,6.486,13.932,2.13c5.86,5.441,13.679,3.062,13.932-2.13C594.772,224.414,585.084,223.706,579.6,229.26Zm-10.357,2.188c-.19-2.371,4.663-3.537,8.55-.583C574.649,234.052,569.679,234.724,569.24,231.448Zm13.151.777c4.275-4.582,9.642-4.434,10.1-1.29.47,2.386-5.351,4-10.1,1.286Z" transform="translate(56.447 185.751)" fill="#fdfdfd"/>
+        <g transform="matrix(1, 0, 0, 1, 622.29, 402.6)" filter="url(#mai-copy)">
+          <path id="mai-copy-3" data-name="mai-copy" d="M579.6,229.26c-5.2-5.134-12.688-4.213-12.688,2.231s8.46,6.486,13.932,2.13c5.86,5.441,13.679,3.062,13.932-2.13C594.772,224.414,585.084,223.706,579.6,229.26Zm-10.357,2.188c-.19-2.371,4.663-3.537,8.55-.583C574.649,234.052,569.679,234.724,569.24,231.448Zm13.151.777c4.275-4.582,9.642-4.434,10.1-1.29.47,2.386-5.351,4-10.1,1.286Z" transform="translate(-565.84 -216.84)" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

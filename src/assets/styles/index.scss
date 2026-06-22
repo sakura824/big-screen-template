@@ -1,0 +1,321 @@
+@import "./transitions.scss";
+@import "./fonts.scss";
+
+body {
+  height: 100%;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: 'font-normal';
+}
+
+label {
+  font-weight: 700;
+}
+
+html {
+  height: 100%;
+  box-sizing: border-box;
+}
+
+#app {
+  height: 100%;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+//每个数据面板高度
+.panel-content {
+  height: 100%;
+  overflow-y: scroll;
+}
+
+//文字标题样式
+.font_style_youshe {
+  font-family: "youshe";
+  background: linear-gradient(to bottom, rgba(0, 153, 255, 1) 46%, rgba(0, 120, 200, 1) 80%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  // &::before {
+  //   z-index: -1;
+  //   content: attr(data-content);
+  //   position: absolute;
+  //   text-shadow: 0px 2px 1px rgba(99, 131, 164, 0.66), 0px 0px 4px #4CA4FF;
+  // }
+
+}
+
+
+
+//更多按钮
+.enlarged_icon {
+  width: 20px;
+  height: 20px;
+  background: url('@/assets/images/enlarged_icon.png');
+  background-size: 100% 100%;
+  cursor: pointer;
+  opacity: 0.8;
+
+  &:hover {
+    opacity: 1;
+  }
+}
+
+
+.select-h-26, .input-waterlogging {
+  .el-input__inner {
+    height: 30px;
+    line-height: 30px;
+  }
+
+  /* 设置右侧按钮居中 */
+  .el-input__suffix {
+    top: 5px;
+  }
+
+  .el-input__icon {
+    line-height: inherit;
+  }
+
+  .el-input__suffix-inner {
+    display: inline-block;
+  }
+}
+
+
+
+//按钮 正常 primary
+.btn-primary {
+  background: linear-gradient( 180deg, rgba(0,153,255,0.84) 0%, rgba(53,138,255,0.84) 100%);
+  border-radius: 4px ;
+  border: 1px solid #369eff;
+  overflow: hidden;
+  color: #fff;
+  &:hover,
+  &:focus,
+  &:active {
+    background: linear-gradient( 180deg, rgba(53,138,255,0) 0%, rgba(53,138,255,0.3) 100%);
+    border: 1px solid #369eff !important;
+    color: #0099FF !important;
+  }
+}
+
+// 搜索按钮
+.btn-search {
+  background: linear-gradient( 180deg, rgba(53,138,255,0) 0%, rgba(53,138,255,0.3) 100%);
+  border-radius: 4px;
+  border: 1px solid rgba(53,138,255,0.4);
+  overflow: hidden;
+  color: #0099FF;
+
+  &:hover,
+  &:focus,
+  &:active {
+    background: linear-gradient( 180deg, rgba(0,153,255,0.84) 0%, rgba(53,138,255,0.84) 100%);
+    color: #fff !important;
+  }
+}
+
+//监测选择框样式
+.monitoring_select_box {
+  pointer-events: auto;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(30% 77% at 60% 100%,
+      rgba(162, 210, 255, 0.15) 4%,
+      rgba(0, 132, 255, 0) 100%),
+    rgba(7, 35, 61, 0.6);
+  box-shadow: inset 0px 4px 20px 0px rgba(54, 158, 255, 0.5),
+    inset 0px -8px 10px 0px rgba(54, 158, 255, 0.21);
+  border-radius: 4px 4px 4px 4px;
+  border: 1px solid rgba(54, 158, 255, 1);
+
+  .select_item {
+    cursor: pointer;
+    margin: 8px 6px;
+    padding: 0 18px;
+    color: #fff;
+    text-align: center;
+    font-size: 14px;
+    line-height: 30px;
+    white-space: nowrap;
+    background: linear-gradient(360deg,
+        rgba(19, 121, 217, 0.9) 0%,
+        rgba(0, 53, 102, 0.09) 100%),
+      radial-gradient(30% 77% at 60% 100%,
+        rgba(162, 210, 255, 0.15) 4%,
+        rgba(0, 132, 255, 0) 100%);
+  }
+
+  .select_item_active {
+    color: rgba(0, 255, 251, 1);
+    background: linear-gradient(360deg, rgba(0, 255, 251, 0.9) 0%, rgba(0, 53, 102, 0.09) 70%), linear-gradient(360deg, rgba(162, 210, 255, 0.15) 4%, rgba(0, 132, 255, 0) 100%);
+  }
+}
+
+
+//缩放时候修改下拉框位置  需要设置:popper-append-to-body="false"
+.el-select-dropdown {
+  // right: 0px !important;
+  // top: auto !important;
+  // left: auto !important;
+}
+//时间选择框同上
+// .el-picker-panel {
+//   top: auto !important;
+// left: auto !important;
+// }
+
+// 弹窗样式
+.el-dialog {
+  background: transparent;
+  box-shadow: none;
+}
+
+// 弹窗头部
+.el-dialog__header {
+  background: url("@/assets/images/dialog_header_bg.png") no-repeat center center;
+  background-color: #000;
+  background-size: 100% 100%;
+  padding-bottom: 14px;
+  text-align: left;
+  .el-dialog__title {
+    position: relative;
+
+    &::before {
+      content: '';
+      background: url("@/assets/images/dialog_header_icon.png");
+      background-size: 100% 100%;
+      width: 26px;
+      height: 26px;
+      position: absolute;
+      left: -30px;
+    }
+  }
+}
+
+// 弹窗内容
+// .el-dialog__footer
+.el-dialog__body {
+  // background: linear-gradient(to top, #0A3D7B, #083163);
+  // background: url("@/assets/images/dialog_body_bg.png") no-repeat center center;
+  background: #fff;
+  background-size: 100% 100%;
+}
+
+.el-dialog__title {
+  color: #fff;
+  margin-left: 20px;
+  font-size: 24px;
+}
+
+
+// 修改弹窗关闭按钮颜色
+.el-dialog__headerbtn .el-dialog__close {
+  color: #fff;
+  font-size: 30px;
+}
+
+//loading样式
+.el-loading-mask {
+  background-color: rgba(194, 221, 240, 0.4) !important;
+}
+
+.pdf-loading-mask {
+  background-color: rgba(0,0,0, 0.7) !important;
+  .el-loading-text {
+    font-size: 20px;
+  }
+}
+
+//暂无数据
+.el-table__empty-text {
+  color: #000
+}
+
+// 自定义确认弹窗样式
+.custom-confirm {
+  background-color: #042949;
+  border: 1px solid #124d7e;
+  .el-message-box__title {
+      color: #fff;
+  }
+  .el-message-box__content {
+      color: #fff;
+  }
+  .el-button {
+      background: rgb(0, 23, 41, 0.8);
+      box-shadow: inset 0px 3px 26px 1px rgb(69, 150, 245, 0.8);
+      border: none;
+      color: #fff;
+      &:hover {
+        background: #001729;
+        box-shadow: inset 0px 3px 26px 1px #0460ca;
+      }
+    }
+}
+
+
+//单选框样式 el-radio
+.el-radio {
+  .el-radio__input {
+    .el-radio__inner {
+      border: none;
+      background-color: rgba(54, 158, 255, 0.40);
+      border-radius: 0;
+    }
+  }
+  .is-checked {
+    .el-radio__inner {
+      background-color: rgba(54, 158, 255, 1);
+      &::after {
+        border-radius: 0;
+        width: 6px;
+        height: 6px;
+      }
+    }
+  }
+}
+
+
+//时间选择器样式
+// .el-date-editor.is-dark.el-input__inner {
+//     background: #fff !important;
+//     box-shadow: none;
+// }
+// //时间选择器输入框样式
+// .el-date-editor.is-dark {
+//   .el-range-input,
+//   .el-range-separator {
+//     color: #000 !important;
+//   }
+// }
+// //时间选择器面板样式
+// .el-picker-panel.el-date-range-picker.is-dark {
+//   box-shadow: none;
+//   background: #fff;
+//   color: #000;
+//   border: 1px solid #388FE1;
+// }
+// .el-picker-panel__icon-btn {
+//   color: #000 !important;
+// }
+// .el-picker-panel__icon-btn.el-icon-d-arrow-right {
+//   color: #000 !important;
+// }
+// .el-picker-panel__icon-btn.el-icon-d-arrow-left {
+//   color: #000 !important;
+// }
+// .el-picker-panel__icon-btn.el-icon-d-arrow-right {
+//   color: #000 !important;
+// }
+// .el-picker-panel__icon-btn.el-icon-d-arrow-left {
+//   color: #000 !important;
+// }
